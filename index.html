@@ -69,15 +69,17 @@
                 <div class="cta-buttons">
                     <a href="#contact" class="btn primary">Get In Touch</a>
                     <a href="#projects" class="btn primary">View My Work</a>
-
+                    <a href="javascript:void(0)" onclick="downloadFile('resume/SreerajSudhakaranResume.pdf')" class="btn primary">
+                        Download Resume
+                    </a>
                     <!-- Download Resume Dropdown -->
-                    <div class="dropdown">
-                        <button class="btn primary dropdown-btn">Download Resume ▼</button>
+                    <!-- <div class="dropdown">
+                        <button class="btn primary dropdown-btn">Download Resume</button>
                         <div class="dropdown-content">
                             <a href="#" onclick="downloadFile('resume/SreerajSudhakaran_Embedded.pdf')">Embedded Resume</a>
                             <a href="#" onclick="downloadFile('resume/SreerajSudhakaran_Python.pdf')">Python Resume</a>
                         </div>
-                    </div>
+                    </div> -->
 
                 </div>
             </div>
@@ -111,6 +113,10 @@
               <div class="logo-container">
                 <img src="img/azure.png" alt="Azure">
                 <span class="logo-name">Azure</span>
+              </div>
+              <div class="logo-container">
+                <img src="img/zephyr.png" alt="Zephyr">
+                <span class="logo-name">Zephyr</span>
               </div>
               <div class="logo-container">
                 <img src="img/freertos.png" alt="FreeRTOS">
@@ -202,9 +208,9 @@
                         </div>
                     </div>
                     <div class="about-text">
-                        <p>Hello! I'm a Software Engineer with over 5 years of experience in embedded systems and Python development. I specialize in developing firmware for ARM-based microcontrollers using C/C++, as well as building scalable Python applications, APIs, and automation workflows. My work spans low-level driver development, real-time embedded systems, and cloud-integrated solutions, making me comfortable across both hardware and software domains.</p>
-                        <p>I enjoy tackling complex challenges, whether optimizing memory-constrained embedded firmware or developing Python-based microservices for data processing and analytics. Passionate about IoT, AI, and automation, I am always exploring new ways to bridge the gap between embedded systems and high-level applications.</p>
-                        <p>Let’s connect and collaborate on innovative solutions that merge the best of both worlds! 🚀</p>
+                        <p>Hello! I'm an Embedded Software Engineer with 8+ years of experience turning low-power hardware into smart, connected devices.</p>
+                        <p>I build firmware for BLE, LTE, and GNSS connected systems on Zephyr RTOS and FreeRTOS, working across nRF, STM32, and ESP32 platforms, from real time drivers and wireless stacks to on device machine learning with Edge Impulse. I also bring a full stack view of connected products, having built the data pipelines that carry information from the edge to the cloud.</p>
+                        <p>I'm driven by the challenge of making small, resource constrained devices do more with less: longer battery life, smarter sensing, more reliable connectivity. Let's build something at the edge.</p>
                         <div class="about-tags">
                             <div class="tags">
                                 <i class="fas fa-graduation-cap"></i>
@@ -212,7 +218,7 @@
                             </div>
                             <div class="tags">
                                 <i class="fas fa-briefcase"></i>
-                                <span>5+ Years Experience</span>
+                                <span>8+ Years Experience</span>
                             </div>
                             <div class="tags">
                                 <i class="fas fa-map-marker-alt"></i>
@@ -269,6 +275,7 @@
                             <span class="skill-tag" data-category="embedded-skills">PIC</span>
                             <span class="skill-tag" data-category="embedded-skills">ATmega</span>
                             <span class="skill-tag" data-category="embedded-skills">ESP32</span>
+                            <span class="skill-tag" data-category="embedded-skills">LTE</span>
                             <span class="skill-tag" data-category="embedded-skills">GSM/GPRS</span>
                             <span class="skill-tag" data-category="embedded-skills">GPS</span>
                             <span class="skill-tag" data-category="embedded-skills">WiFi</span>
@@ -428,6 +435,7 @@
                         <div class="skill-tags">
                             <span class="skill-tag">Jira</span>
                             <span class="skill-tag">ClickUp</span>
+                            <span class="skill-tag">Zenhub</span>
                         </div>
                     </div>
                 </div>
@@ -440,6 +448,23 @@
             <div class="container">
                 <h2 class="section-title">Work Experience</h2>
                 <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2025 - 2026</div>
+                        <div class="timeline-content">
+                            <h3>Firmware Engineer</h3>
+                            <h4>Assetflo, Kitchener, ON</h4>
+                            <ul>
+                                <li>Trained and deployed on device machine learning models using Edge Impulse on Zephyr RTOS.</li>
+                                <li>Built motion classification pipelines for MEMS sensor data to detect abnormal behavior.</li>
+                                <li>Implemented motion aware LTE connection management to reduce unnecessary cellular usage.</li>
+                                <li>Designed a BLE based indoor tracking system on low power nRF hardware.</li>
+                                <li>Built a custom BLE GATT service for remote device configuration management.</li>
+                                <li>Improved field battery life through refined sleep cycle and wake interrupt logic.</li>
+                                <li>Led SDK migrations and version upgrades for legacy Zephyr firmware applications.</li>
+                                <li>Owned technical documentation and process standardization for the firmware team.</li>
+                            </ul>
+                        </div>
+                    </div>
                     <div class="timeline-item">
                         <div class="timeline-date">2022 - 2024</div>
                         <div class="timeline-content">
@@ -514,6 +539,24 @@
                 </div>
                 
                 <div class="projects-grid">
+                    <div class="project-card" data-category="embedded">
+                        <div class="project-label">Edge ML</div>
+                        <!-- <img src="img/project2.jpg" alt="Motion Classification on nRF9160"> -->
+                        <div class="project-img">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Edge ML Motion Classification on nRF9160</h3>
+                        <p>Trained and deployed an on-device machine learning model using Edge Impulse to classify MEMS motion and vibration data on Zephyr RTOS. Enabled real-time detection of abnormal vibration and idle/motion states, reducing unnecessary LTE connections and improving power efficiency.</p>
+                        <div class="project-tech">
+                            <span>C</span>
+                            <span>nRF9160</span>
+                            <span>Zephyr RTOS</span>
+                            <span>Edge Impulse</span>
+                            <span>MEMS Sensor</span>
+                            <span>BLE/LTE</span>
+                        </div>
+                        <!-- <a href="#" class="btn">View Project</a> -->
+                    </div>
                     <div class="project-card" data-category="embedded">
                         <div class="project-label">Embedded C</div>
                         <!-- <img src="img/project1.jpg" alt="Smart Home Hub"> -->
